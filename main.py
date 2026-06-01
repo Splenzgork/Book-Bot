@@ -21,4 +21,3 @@ letters = sort_dicts(char_count(filepath))
 for letter in letters:
 	print(f"{letter['char']}: {letter['num']}")
 
-#ALALALALALAALALALALALALAAL
